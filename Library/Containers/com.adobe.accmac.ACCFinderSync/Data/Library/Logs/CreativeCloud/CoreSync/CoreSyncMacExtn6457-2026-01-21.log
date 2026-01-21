@@ -1,0 +1,6 @@
+2026-01-21T17:07:15.257366Z: t=0103: Info: extension.bridge(6457): Attempting to attach shared connection (ACCFinderBridge.mm.-[ACCFinderBridge2 setupCommunication].209)
+2026-01-21T17:07:15.258591Z: t=0103: Info: extension.bridge(6457): Exiting: creating shared connection (ACCFinderBridge.mm.-[ACCFinderBridge2 setupCommunication].233)
+2026-01-21T17:07:15.258974Z: t=0103: Info: extension.bridge(6457): intialization succsessfull (ACCFinderBridge.mm.-[ACCFinderBridge2 init].151)
+2026-01-21T17:07:15.259038Z: t=0103: Info: extension.findersync(6457): init. compiled: Oct  8 2025 19:40:25 (ACCFinderSync.mm.-[ACCFinderSync initWithOverriddenController:].53)
+2026-01-21T17:07:20.633292Z: t=0103: Info: extension.bridge(6457): Enter: Invaldating connection for 0x7feec583b580 (ACCFinderBridge.mm.-[ACCFinderBridge2 invalidateThreads].185)
+2026-01-21T17:07:20.635599Z: t=0103: Info: extension.bridge(6457): Exiting: Invaldating connection for 0x7feec583b580 (ACCFinderBridge.mm.-[ACCFinderBridge2 invalidateThreads].200)
